@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**yhhya/yhhya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# السلام عليكم! I'm Yahya Hossain 👋
 
-Here are some ideas to get you started:
+### يحيى حسين | Exploring AI, LLMs 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about
+understanding how intelligent systems work.
+
+I enjoy exploring the mathematics behind AI,
+learning about emerging technologies, and
+turning complex concepts into visual explanations.
+
+## 🧠 Current Interests
+
+- Large Language Models (LLMs)
+- Transformer Architecture & Attention
+- Machine Learning and Deep Learning
+- Emerging Technologies
+
+## 📚 Currently Learning
+
+- Python for AI and Scientific Computing
+- Linear Algebra and Calculus for ML
+- How LLMs Work
+- Web Development
+
+## 🚀 Projects
+
+I'm currently building my first projects.
+Stay tuned!
+
+## 🎯 My Goal
+
+To understand AI from first principles,
+build meaningful projects, and share
+what I learn along the way.
+
+---
+
+*"Understanding intelligence, one concept at a time."*
